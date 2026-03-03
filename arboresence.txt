@@ -1,0 +1,50 @@
+STRUCTURE COMPLÈTE DU PROJET OKFAM
+
+OkFam/
+│
+├── index.html          (Splash animé)
+├── login.html          (Connexion / Inscription)
+├── home.html           (Liste des chats)
+├── chat.html           (Conversation)
+├── status.html         (Statuts éphémères)
+├── profile.html        (Profil utilisateur)
+├── admin.html          (Dashboard admin)
+├── announcement.html   (Annonces officielles)
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   ├── firebase-config.js
+│   ├── auth.js
+│   ├── home.js
+│   ├── chat.js
+│   ├── status.js
+│   ├── profile.js
+│   ├── admin.js
+│   ├── announcement.js
+│   └── utils.js
+│
+└── assets/
+    ├── images/
+    ├── icons/
+    └── sounds/
+
+
+
+
+    <script type="module">
+  import { initializeApp } from 
+  "https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js";
+
+  const firebaseConfig = {
+    apiKey: "XXXX",
+    authDomain: "XXXX",
+    projectId: "XXXX",
+    storageBucket: "XXXX",
+    messagingSenderId: "XXXX",
+    appId: "XXXX"
+  };
+
+  const app = initializeApp(firebaseConfig);
+</script>

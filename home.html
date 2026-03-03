@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Accueil - OkFam</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-light">
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark okfam-navbar px-3">
+    <a class="navbar-brand fw-bold" href="#">OkFam</a>
+
+    <div class="ms-auto">
+        <a href="status.html" class="btn btn-sm btn-warning me-2">Statuts</a>
+        <a href="profile.html" class="btn btn-sm btn-light">Profil</a>
+    </div>
+</nav>
+
+<div class="container mt-4">
+
+    <!-- 🔔 Notification Admin Épinglée -->
+    <div class="alert alert-warning shadow-sm pinned-announcement">
+        📢 <strong>Annonce Admin :</strong> Réunion familiale dimanche à 18h.
+    </div>
+
+    <!-- 👨‍👩‍👧 Groupe Famille -->
+    <div class="card chat-card mb-3" onclick="openChat('groupe')">
+        <div class="d-flex align-items-center p-3">
+
+            <img src="assets/images/group.png" class="chat-avatar me-3">
+
+            <div class="flex-grow-1">
+                <h6 class="mb-0 fw-bold text-primary">Groupe Famille</h6>
+                <small class="text-muted">Dernier message : À ce soir 🙏</small>
+            </div>
+
+            <span class="badge bg-success rounded-circle online-indicator"></span>
+        </div>
+    </div>
+
+    <!-- 👤 Chats Privés -->
+    <h6 class="text-muted mt-4 mb-3">Messages privés</h6>
+
+    <div id="privateChats">
+
+        <div class="card chat-card mb-2" onclick="openChat('charonne')">
+            <div class="d-flex align-items-center p-3">
+
+                <img src="assets/images/user1.jpg" class="chat-avatar me-3">
+
+                <div class="flex-grow-1">
+                    <h6 class="mb-0">Charonne</h6>
+                    <small class="text-muted">Je t’appelle plus tard</small>
+                </div>
+
+                <span class="badge bg-success rounded-circle online-indicator"></span>
+            </div>
+        </div>
+
+        <div class="card chat-card mb-2" onclick="openChat('gloire')">
+            <div class="d-flex align-items-center p-3">
+
+                <img src="assets/images/user2.jpg" class="chat-avatar me-3">
+
+                <div class="flex-grow-1">
+                    <h6 class="mb-0">Gloire</h6>
+                    <small class="text-muted">Merci pour l’info 👍</small>
+                </div>
+
+                <span class="badge bg-secondary rounded-circle online-indicator"></span>
+            </div>
+        </div>
+
+        <div class="card chat-card mb-2" onclick="openChat('thomas')">
+            <div class="d-flex align-items-center p-3">
+
+                <img src="assets/images/user3.jpg" class="chat-avatar me-3">
+
+                <div class="flex-grow-1">
+                    <h6 class="mb-0">Thomas</h6>
+                    <small class="text-muted">On se voit demain</small>
+                </div>
+
+                <span class="badge bg-success rounded-circle online-indicator"></span>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/chat.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>OkFam - Bienvenue</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <!-- Style personnalisé -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="splash-screen">
+
+    <div class="container text-center d-flex flex-column justify-content-center align-items-center vh-100">
+        <img src="assets/images/logo.png" alt="OkFam Logo" class="logo mb-4">
+
+        <h1 class="okfam-title">OkFam</h1>
+
+        <p class="slogan">Unis dans le sang, connectés par le cœur</p>
+
+        <div class="spinner-border text-warning mt-4" role="status"></div>
+    </div>
+
+    <script>
+        // Redirection automatique après 3 secondes
+        setTimeout(function(){
+            window.location.href = "login.html";
+        }, 3000);
+    </script>
+
+</body>
+</html>

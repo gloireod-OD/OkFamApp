@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin - OkFam</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-light">
+
+<!-- 🔵 Navbar -->
+<nav class="navbar navbar-dark okfam-navbar px-3">
+    <a href="home.html" class="text-white text-decoration-none me-3">←</a>
+    <span class="navbar-brand mb-0 h1">Dashboard Admin</span>
+</nav>
+
+<div class="container mt-4">
+
+    <!-- ➕ Ajouter un membre -->
+    <div class="card p-3 shadow-sm mb-4">
+        <form id="addMemberForm" class="d-flex gap-2">
+            <input type="text" id="memberName" class="form-control" placeholder="Nom du membre" required>
+            <button type="submit" class="btn btn-warning">Ajouter</button>
+        </form>
+    </div>
+
+    <!-- 📝 Liste des membres -->
+    <h6 class="text-muted mb-2">Membres</h6>
+    <ul id="membersList" class="list-group mb-4"></ul>
+
+    <!-- 📢 Ajouter une annonce -->
+    <div class="card p-3 shadow-sm mb-4">
+        <form id="addAnnouncementForm" class="d-flex gap-2">
+            <input type="text" id="announcementText" class="form-control" placeholder="Texte de l'annonce" required>
+            <button type="submit" class="btn btn-warning">Publier</button>
+        </form>
+    </div>
+
+    <!-- 📌 Liste des annonces épinglées -->
+    <h6 class="text-muted mb-2">Annonces épinglées</h6>
+    <ul id="announcementsList" class="list-group"></ul>
+
+</div>
+
+<script src="js/admin.js"></script>
+
+</body>
+</html>

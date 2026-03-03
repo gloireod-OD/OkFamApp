@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Annonces - OkFam</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-light">
+
+<!-- 🔵 Navbar -->
+<nav class="navbar navbar-dark okfam-navbar px-3">
+    <a href="home.html" class="text-white text-decoration-none me-3">←</a>
+    <span class="navbar-brand mb-0 h1">Annonces</span>
+</nav>
+
+<div class="container mt-4">
+
+    <h6 class="text-muted mb-2">Annonces épinglées</h6>
+    <ul id="pinnedAnnouncementsList" class="list-group mb-4"></ul>
+
+    <h6 class="text-muted mb-2">Autres annonces</h6>
+    <ul id="otherAnnouncementsList" class="list-group"></ul>
+
+</div>
+
+<script src="js/announcement.js"></script>
+</body>
+</html>

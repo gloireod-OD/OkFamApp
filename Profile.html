@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Profil - OkFam</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-light">
+
+<!-- 🔵 Navbar -->
+<nav class="navbar navbar-dark okfam-navbar px-3">
+    <a href="home.html" class="text-white text-decoration-none me-3">←</a>
+    <span class="navbar-brand mb-0 h1">Mon Profil</span>
+</nav>
+
+<div class="container mt-4">
+
+    <div class="card p-4 shadow-sm text-center">
+
+        <!-- Photo Profil -->
+        <div class="profile-photo-wrapper mx-auto mb-3">
+            <img id="profileImage"
+                 src="assets/images/default.jpg"
+                 class="profile-photo">
+        </div>
+
+        <input type="file" id="photoInput" class="d-none">
+
+        <button class="btn btn-light mb-3"
+                onclick="document.getElementById('photoInput').click()">
+            📷 Changer la photo
+        </button>
+
+        <!-- Infos -->
+        <form id="profileForm">
+
+            <div class="mb-3 text-start">
+                <label class="form-label">Nom complet</label>
+                <input type="text" id="fullName" class="form-control">
+            </div>
+
+            <div class="mb-3 text-start">
+                <label class="form-label">Email</label>
+                <input type="text" id="email" class="form-control" disabled>
+            </div>
+
+            <button type="submit" class="btn btn-warning w-100 mb-3">
+                Enregistrer
+            </button>
+
+        </form>
+
+        <button id="logoutBtn" class="btn btn-danger w-100">
+            Déconnexion
+        </button>
+
+    </div>
+
+</div>
+
+<script type="module" src="js/profile.js"></script>
+
+</body>
+</html>

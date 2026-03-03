@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Statuts - OkFam</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-light">
+
+<!-- 🔵 Navbar -->
+<nav class="navbar navbar-dark okfam-navbar px-3">
+    <a href="home.html" class="text-white text-decoration-none me-3">←</a>
+    <span class="navbar-brand mb-0 h1">Statuts</span>
+</nav>
+
+<div class="container mt-4">
+
+    <!-- ➕ Publier un statut -->
+    <div class="card p-3 shadow-sm mb-4">
+        <form id="statusForm">
+            <div class="mb-2">
+                <textarea class="form-control" id="statusText" 
+                    placeholder="Exprime-toi..." rows="2"></textarea>
+            </div>
+
+            <div class="d-flex justify-content-between align-items-center">
+                <input type="file" id="statusImage" class="d-none">
+
+                <button type="button" class="btn btn-light"
+                        onclick="document.getElementById('statusImage').click()">
+                    📷 Ajouter image
+                </button>
+
+                <button type="submit" class="btn btn-warning">
+                    Publier
+                </button>
+            </div>
+        </form>
+    </div>
+
+    <!-- 📸 Liste des Statuts -->
+    <h6 class="text-muted mb-3">Statuts récents</h6>
+
+    <div id="statusList">
+
+        <!-- Exemple Statut -->
+        <div class="status-item mb-3" onclick="viewStatus(this)">
+            <div class="d-flex align-items-center">
+
+                <div class="status-avatar-wrapper me-3">
+                    <img src="assets/images/user1.jpg" class="status-avatar">
+                </div>
+
+                <div>
+                    <h6 class="mb-0">Charonne</h6>
+                    <small class="text-muted">Il y a 1 heure</small>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/status.js"></script>
+
+</body>
+</html>
